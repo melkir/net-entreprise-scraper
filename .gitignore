@@ -1,6 +1,5 @@
 /target
 .DS_Store
-.shuttle*
 Secrets*.toml
 .wrangler
 node_modules
