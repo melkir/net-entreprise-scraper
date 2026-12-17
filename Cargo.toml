@@ -17,6 +17,9 @@ regex = { version = "1.13.0", default-features = false, features = [
     "unicode-gencat",
     "unicode-perl",
 ] }
+chrono = { version = "0.4", default-features = false, features = ["serde"] }
+url = { version = "2", features = ["serde"] }
+html-escape = "0.3.1"
 
 [dev-dependencies]
 serde_json = "1.0"
@@ -25,3 +28,9 @@ serde_json = "1.0"
 opt-level = "z"
 lto = true
 codegen-units = 1
+
+[lints.clippy]
+unwrap_used = "deny"
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
